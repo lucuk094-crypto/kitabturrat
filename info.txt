@@ -1,0 +1,72 @@
+URL: https://kitab.solusisantri.com/?fbclid=PAb21jcAWMiqhleHRuA2FlbQEwAHBkb2YCYWRpZAGrPMPDeuTgc3J0YwZhcHBfaWQPNTY3MDY3MzQzMzUyNDI3AAGnYO9NsoFQo0WVBjxLlEfU-lhPaXi9V4TwxWgrXnfTRN-sT8uV-lYVwrdM0pA_aem_NeD-OU1JJGlOduXP5gDh3A&utm_medium=paid&utm_source=ig&utm_id=120256626533900496&utm_content=120256626535650496&utm_term=120256626534030496&utm_campaign=120256626533900496
+Title: Mujadid Turats — Perpustakaan Kitab Turats
+Description: Perpustakaan digital kitab turats: baca dan unduh PDF kitab ulama salaf.
+Language: id
+Theme color: #2457B8
+Server: DomaiNesia
+
+Logos:
+  [Favicon] https://kitab.solusisantri.com/favicon.svg
+  [Web manifest icon (512x512)] https://kitab.solusisantri.com/icons/icon-512.png
+  [Web manifest icon (512x512)] https://kitab.solusisantri.com/icons/icon-maskable-512.png
+  [Web manifest icon (192x192)] https://kitab.solusisantri.com/icons/icon-192.png
+  [Apple touch icon] https://kitab.solusisantri.com/icons/apple-touch-icon.png
+  [Default /favicon.ico] https://kitab.solusisantri.com/favicon.ico
+
+Resources:
+  [CSS] https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Scheherazade+New:wght@400;500;700&family=Aref+Ruqaa:wght@400;700&family=Reem+Kufi:wght@500;700&family=Newsreader:wght@500;600&family=DM+Sans:wght@500;700&display=swap
+  [JS] https://kitab.solusisantri.com/i18n.js?v=20261210000500
+  [JS] https://kitab.solusisantri.com/app.js?v=20261214211544
+  [JS] https://kitab.solusisantri.com/track.js?v=2
+  [JS] https://kitab.solusisantri.com/bukti.js?v=3
+
+Hidden & deeper files:
+  [DATA] https://kitab.solusisantri.com/manifest.webmanifest  (<link rel="manifest"> • HTTP 200)
+  [FILE] https://solusisantri.com/unduh/MujadidTurats.apk  (found in app.js • HTTP 200)
+  [PAGE] https://bm.solusisantri.com/admin.html  (found in app.js • HTTP 200)
+  [PAGE] https://kitab.solusisantri.com/api/bukti.php  (found in bukti.js • HTTP 200)
+  [PAGE] https://kitab.solusisantri.com/index.html  (found in sw.js • HTTP 200)
+  [PAGE] https://kitab.solusisantri.com/index.html?source=pwa  (found in manifest.webmanifest • HTTP 200)
+  [PAGE] https://solusisantri.com/mujadid.html  (found in app.js • HTTP 200)
+  [JS] https://kitab.solusisantri.com/sw.js  (public file • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUgtLMS7JNKIjk.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUrtLMS7JNKIjk.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUutLMS7JNK.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/amiri/v30/J7acnpd8CGxBHp2VkaY6zp5gGDAbnCA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/amiri/v30/J7acnpd8CGxBHp2VkaY_zp5gGDAb.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/amiri/v30/J7acnpd8CGxBHp2VkaYxzp5gGDAbnCA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/arefruqaa/v26/WwkYxPW1E165rajQKDulKDwNQNAY2f34Fdj3cQ.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/arefruqaa/v26/WwkYxPW1E165rajQKDulKDwNQNUY2f34Fdg.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/arefruqaa/v26/WwkYxPW1E165rajQKDulKDwNQNsY2f34Fdj3cQ.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/arefruqaa/v26/WwkbxPW1E165rajQKDulIIIoVfg61NfCHA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/arefruqaa/v26/WwkbxPW1E165rajQKDulIIcoVfg61Nc.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/arefruqaa/v26/WwkbxPW1E165rajQKDulIIkoVfg61NfCHA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K6z9mXg.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu6-K6z9mXgjU0.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/newsreader/v26/cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBAbCJYQ5ayZCzn4.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/newsreader/v26/cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBAbDJYQ5ayZCzn4.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/newsreader/v26/cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBAbNJYQ5ayZC.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/notonaskharabic/v44/RrQKbpV-9Dd1b1OAGA6M9PkyDuVBeN2DHV2mLXgzTrc.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/notonaskharabic/v44/RrQKbpV-9Dd1b1OAGA6M9PkyDuVBeN2GHV2mLXgz.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/notonaskharabic/v44/RrQKbpV-9Dd1b1OAGA6M9PkyDuVBeN2IHV2mLXgzTrc.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/notonaskharabic/v44/RrQKbpV-9Dd1b1OAGA6M9PkyDuVBeN36HV2mLXgzTrc.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/notonaskharabic/v44/RrQKbpV-9Dd1b1OAGA6M9PkyDuVBeN3oHV2mLXgzTrc.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yygg_vbd-E.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yygg_vbd-E.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yygg_vbd-E.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/reemkufi/v28/2sDcZGJLip7W2J7v7wQzZ2W5Kb8VZBHR.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/reemkufi/v28/2sDcZGJLip7W2J7v7wQzZmW5Kb8VZBHR.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/reemkufi/v28/2sDcZGJLip7W2J7v7wQzaGW5Kb8VZA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/reemkufi/v28/2sDcZGJLip7W2J7v7wQzbWW5Kb8VZBHR.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaZrFhTvxVnHDvUkUiHg8jprP4DOwFmO3wq9IqeuA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaZrFhTvxVnHDvUkUiHg8jprP4DOwRmO3wq9Io.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaZrFhTvxVnHDvUkUiHg8jprP4DOwpmO3wq9IqeuA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaerFhTvxVnHDvUkUiHg8jprP4DM79DLl8I-aCksSC1rw.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaerFhTvxVnHDvUkUiHg8jprP4DM79DLlEI-aCksSA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaerFhTvxVnHDvUkUiHg8jprP4DM79DLlQI-aCksSC1rw.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaerFhTvxVnHDvUkUiHg8jprP4DM_dFLl8I-aCksSC1rw.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaerFhTvxVnHDvUkUiHg8jprP4DM_dFLlEI-aCksSA.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/scheherazadenew/v21/4UaerFhTvxVnHDvUkUiHg8jprP4DM_dFLlQI-aCksSC1rw.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/sora/v17/xMQ9uFFYT72X5wkB_18qmnndmSdSnh2BAfO5mnuyOo1lfiQwV6-xo6eeIw.woff2  (found in css2 • HTTP 200)
+  [FONT] https://fonts.gstatic.com/s/sora/v17/xMQ9uFFYT72X5wkB_18qmnndmSdSnh2BAfO5mnuyOo1lfiQwWa-xo6eeI7fM.woff2  (found in css2 • HTTP 200)
